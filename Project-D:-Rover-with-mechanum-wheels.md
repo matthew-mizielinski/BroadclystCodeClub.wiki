@@ -55,7 +55,7 @@ An example simple make code program that can run a sequence of different movemen
 
 ## Extensions
 
-The rover also has a piezo buzzer attached to pin 0 (part of the sensor:bit used to attach the microbit) allowing annoying music to be played, and a sonar:bit attached to pin 1 giving a fairly crude distance sensor facing forward.
+The rover also has a piezo buzzer attached to pin 0 (part of the sensor:bit used to attach the microbit) allowing annoying music to be played, and a sonar:bit attached to pin 1 giving a fairly crude distance sensor facing forward ([Example code](https://makecode.microbit.org/_Td0bbJef2bkj) ).
 
 Further extensions are planned to include a set of neopixels and a servo mounted VL53L1X Time of Flight distance sensor.
 
